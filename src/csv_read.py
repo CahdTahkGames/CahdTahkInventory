@@ -1,0 +1,1 @@
+open('TCGplayer__MyPricing_20251010_051217.csv', 'r' )
